@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=http://example.com/" />
+Click [HERE](https://github.com/stickify/stickify-web-app/blob/gh-pages/guide/README.md) to view the Stickify Quickstart Guide. 
