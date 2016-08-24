@@ -1,1 +1,0 @@
-Click [HERE](https://github.com/stickify/stickify-web-app/blob/gh-pages/guide/README.md) to view the Stickify Quickstart Guide. 
